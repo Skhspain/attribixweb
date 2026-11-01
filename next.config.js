@@ -316,6 +316,18 @@ const nextConfig = {
         destination: "/resources/how-to-know-whether-your-ecommerce-offer-is-the-problem",
         permanent: true,
       },
+      // Common privacy policy URL variants (2026-11-01): app store listings
+      // and reviewers link to these; the policy lives at /privacy.
+      {
+        source: "/privacy-policy",
+        destination: "/privacy",
+        permanent: true,
+      },
+      {
+        source: "/privacypolicy",
+        destination: "/privacy",
+        permanent: true,
+      },
       // Consolidate the .com domain onto the canonical .app marketing site.
       // App-level redirect only — does not touch vercel.json or Vercel's
       // domain-level www/apex settings, so it can't loop against them.
