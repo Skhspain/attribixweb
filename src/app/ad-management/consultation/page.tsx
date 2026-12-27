@@ -12,6 +12,11 @@ const INCLUDES = [
   { title: "What fits you", desc: "An honest view on whether you need us to run your ads, a one-off check, or neither." },
 ];
 
+// Google Calendar appointment schedule, in the full-URL + ?gv=true form Google
+// uses for website embeds (not the calendar.app.google short link).
+const BOOKING_EMBED_URL =
+  "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3sqUA1PyfdrkvIn3CIzlfdupTNXNl7nkL_GoUBOWWqa0ZLssyLYeb3GJUIs0d6Id2FCNN-yxhT?gv=true";
+
 export default function AdManagementConsultationPage() {
   return (
     <div className="relative min-h-screen bg-gradient-to-br from-[#0F0620] via-[#0E1530] to-[#053B56] text-white overflow-hidden">
@@ -66,8 +71,8 @@ export default function AdManagementConsultationPage() {
                 </div>
               </div>
               <iframe
-                src="https://calendar.app.google/gttKSfK188TrcETA8"
-                className="w-full"
+                src={BOOKING_EMBED_URL}
+                className="w-full bg-white"
                 style={{ height: "640px", border: "none" }}
                 title="Book a free consultation call"
               />
