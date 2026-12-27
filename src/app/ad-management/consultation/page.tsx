@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -7,9 +8,9 @@ import { Reveal } from "@/components/marketing/Reveal";
 import Breadcrumbs from "@/components/marketing/Breadcrumbs";
 
 const INCLUDES = [
-  { title: "Your ads today", desc: "What you run on Facebook and Google now, and what is or isn't working." },
-  { title: "How your sales are counted", desc: "Whether your store reports sales to Facebook and Google correctly (pixel, Conversions API and Google conversion tracking)." },
-  { title: "What fits you", desc: "An honest view on whether you need us to run your ads, a one-off check, or neither." },
+  { icon: "/assets/icons/ad-click.webp", title: "Your ads today", desc: "What you run on Facebook and Google now, and what is or isn't working." },
+  { icon: "/assets/icons/sales-bag.webp", title: "How your sales are counted", desc: "Whether your store reports sales to Facebook and Google correctly (pixel, Conversions API and Google conversion tracking)." },
+  { icon: "/assets/icons/compass.webp", title: "What fits you", desc: "An honest view on whether you need us to run your ads, a one-off check, or neither." },
 ];
 
 // Google Calendar appointment schedule, in the full-URL + ?gv=true form Google
@@ -22,16 +23,32 @@ export default function AdManagementConsultationPage() {
     <div className="relative min-h-screen bg-gradient-to-br from-[#0F0620] via-[#0E1530] to-[#053B56] text-white overflow-hidden">
       <Header />
 
-      <section className="relative mx-auto max-w-4xl px-4 pt-24 pb-10">
+      <section className="relative mx-auto max-w-6xl px-4 pt-24 pb-12">
         <Breadcrumbs items={[{ label: "Ad management", href: "/ad-management" }, { label: "Book a free consultation call" }]} />
         <Reveal>
-          <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.08] tracking-tight text-center">
-            Book a free call
-          </h1>
-          <p className="mt-5 text-base sm:text-lg text-white/65 max-w-xl mx-auto text-center leading-relaxed">
-            A 30-minute call with the people who would run your ads, not a
-            salesperson. Pick a time below.
-          </p>
+          {/* The image is empty on its left half, which is where the text sits
+              from md up. Below md the image goes under the text instead. */}
+          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#01061e] shadow-2xl md:aspect-[1921/819]">
+            <div className="relative z-10 p-6 pb-2 sm:p-8 sm:pb-2 md:flex md:h-full md:w-1/2 md:flex-col md:justify-center md:p-10 lg:p-14">
+              <h1 className="text-4xl lg:text-5xl font-extrabold leading-[1.08] tracking-tight">
+                Book a free call
+              </h1>
+              <p className="mt-4 text-base lg:text-lg text-white/70 max-w-md leading-relaxed">
+                A 30-minute call with the people who would run your ads, not a
+                salesperson. Pick a time below.
+              </p>
+            </div>
+            <div className="relative aspect-[4/3] md:absolute md:inset-0 md:aspect-auto">
+              <Image
+                src="/assets/consultation-banner.webp"
+                alt="Smiling man in a dark blue sweater, next to a chat bubble and a rising chart"
+                fill
+                priority
+                sizes="(min-width: 1152px) 1120px, (min-width: 768px) 100vw, 180vw"
+                className="object-cover object-right"
+              />
+            </div>
+          </div>
         </Reveal>
       </section>
 
@@ -41,9 +58,12 @@ export default function AdManagementConsultationPage() {
             <h2 className="text-lg font-bold text-white/90">What we&apos;ll cover</h2>
             <div className="space-y-4">
               {INCLUDES.map((item) => (
-                <div key={item.title} className="rounded-2xl border border-white/8 bg-white/4 p-4">
-                  <div className="font-semibold text-sm text-white mb-1">{item.title}</div>
-                  <p className="text-xs text-white/55 leading-relaxed">{item.desc}</p>
+                <div key={item.title} className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+                  <Image src={item.icon} alt="" width={80} height={80} className="shrink-0" />
+                  <div>
+                    <div className="font-semibold text-sm text-white mb-1">{item.title}</div>
+                    <p className="text-xs text-white/55 leading-relaxed">{item.desc}</p>
+                  </div>
                 </div>
               ))}
             </div>
