@@ -74,8 +74,8 @@ const COMPANY_DETAILS = [
   {
     k: "Contact",
     v: (
-      <a href="mailto:hello@attribix.app" className={textLink}>
-        hello@attribix.app
+      <a href="mailto:hello@attribix.com" className={textLink}>
+        hello@attribix.com
       </a>
     ),
   },

@@ -65,10 +65,6 @@ export default function AdManagementConsultationPage() {
                   <div className="text-sm font-semibold text-white">Pick a time</div>
                   <div className="text-xs text-white/45 mt-0.5">30 minutes, free</div>
                 </div>
-                <div className="flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-emerald-400" style={{ boxShadow: "0 0 6px rgba(74,222,128,0.8)" }} />
-                  <span className="text-xs text-white/40">Available</span>
-                </div>
               </div>
               <iframe
                 src={BOOKING_EMBED_URL}

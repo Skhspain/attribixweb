@@ -90,7 +90,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} {COMPANY.name}.</p>
           <div className="flex items-center gap-4">
             <CookiePreferencesButton />
-            <CopyEmail email="hello@attribix.app" />
+            <CopyEmail email="hello@attribix.com" />
           </div>
         </div>
 

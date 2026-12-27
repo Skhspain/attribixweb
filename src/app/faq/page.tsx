@@ -61,7 +61,7 @@ export default function FAQPage() {
           <Link href="/ad-management" className={textLink}>
             Ad Management FAQ
           </Link>
-          . Anything else: <a href="mailto:hello@attribix.app" className={textLink}>hello@attribix.app</a>.
+          . Anything else: <a href="mailto:hello@attribix.com" className={textLink}>hello@attribix.com</a>.
         </p>
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">

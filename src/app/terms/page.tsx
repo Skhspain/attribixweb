@@ -185,8 +185,8 @@ export default function TermsPage() {
               Company number 17476759 (England and Wales)
               <br />
               Email:{" "}
-              <a href="mailto:hello@attribix.app" className="underline">
-                hello@attribix.app
+              <a href="mailto:hello@attribix.com" className="underline">
+                hello@attribix.com
               </a>
             </p>
           </section>

@@ -227,10 +227,10 @@ export default function PrivacyPage() {
               <p className="mt-2">
                 To exercise any of these rights, please contact us at{" "}
                 <a
-                  href="mailto:hello@attribix.app"
+                  href="mailto:hello@attribix.com"
                   className="underline underline-offset-4 text-cyan-300 hover:text-cyan-200"
                 >
-                  hello@attribix.app
+                  hello@attribix.com
                 </a>
                 .
               </p>
@@ -266,10 +266,10 @@ export default function PrivacyPage() {
                 If you have any questions about this Privacy Policy or how we
                 handle personal data, you can reach us at{" "}
                 <a
-                  href="mailto:hello@attribix.app"
+                  href="mailto:hello@attribix.com"
                   className="underline underline-offset-4 text-cyan-300 hover:text-cyan-200"
                 >
-                  hello@attribix.app
+                  hello@attribix.com
                 </a>
                 .
               </p>
