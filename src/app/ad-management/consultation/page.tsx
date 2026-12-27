@@ -15,7 +15,7 @@ const INCLUDES = [
 // Google Calendar appointment schedule, in the full-URL + ?gv=true form Google
 // uses for website embeds (not the calendar.app.google short link).
 const BOOKING_EMBED_URL =
-  "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3sqUA1PyfdrkvIn3CIzlfdupTNXNl7nkL_GoUBOWWqa0ZLssyLYeb3GJUIs0d6Id2FCNN-yxhT?gv=true";
+  "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3K6IkGXImdrs_S4tgcOEVgjADLtKYIXgHc5I2vqTqUxdsk_I85HqToiKWNh3HScWkldLtu9f9x?gv=true";
 
 export default function AdManagementConsultationPage() {
   return (
