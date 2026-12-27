@@ -10,7 +10,7 @@
 
 const RESEND_ENDPOINT = "https://api.resend.com/emails";
 
-const LEAD_FROM = process.env.LEAD_NOTIFICATIONS_FROM || "Attribix Website <leads@attribix.app>";
+const LEAD_FROM = process.env.LEAD_NOTIFICATIONS_FROM || "Attribix Website <leads@attribix.email>";
 const LEAD_TO = process.env.LEAD_NOTIFICATIONS_TO || "hello@attribix.com";
 
 export type LeadEmailResult = { ok: true } | { ok: false; error: string };
